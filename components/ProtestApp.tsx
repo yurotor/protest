@@ -8,7 +8,7 @@ type Counts = { total: number; places: Place[] };
 type Done = { place: string; at: number };
 type Status = "idle" | "locating" | "sending";
 
-const POLL_MS = 20_000;
+const POLL_MS = 60_000;
 /** Some in-app browsers never answer a location request at all. */
 const LOCATE_LIMIT_MS = 45_000;
 const DEVICE_KEY = "protest-device";
