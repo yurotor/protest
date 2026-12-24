@@ -29,8 +29,12 @@ main { height: 100dvh; display: grid; grid-template-rows: minmax(0, 1fr) minmax(
 .panel > * { flex-shrink: 0; }
 
 header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-h1 { font-family: var(--font-display); font-size: 2.5rem; line-height: 1; font-weight: 700; }
-.total { display: flex; align-items: baseline; gap: 0.4rem; }
+h1 {
+  font-family: var(--font-display); font-size: 2.5rem; line-height: 1; font-weight: 700;
+  display: flex; align-items: center; gap: 0.625rem; white-space: nowrap;
+}
+.flag { height: 1.875rem; width: auto; flex-shrink: 0; border: 1px solid var(--line); border-radius: 2px; }
+.total { display: flex; flex-direction: column; align-items: flex-end; line-height: 1.2; }
 .total strong { font-size: 2.125rem; font-weight: 800; line-height: 1; color: var(--red); }
 
 .checkin {
@@ -67,3 +71,5 @@ h1 { font-family: var(--font-display); font-size: 2.5rem; line-height: 1; font-w
 }
 
 @media (prefers-reduced-motion: reduce) { .checkin:active { transform: none; } }
+
+@media (max-width: 359px) { h1 { font-size: 2.125rem; } .flag { height: 1.5rem; } }

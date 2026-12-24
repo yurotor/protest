@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { Place } from "@/lib/places";
+import { Flag } from "./Flag";
 import { ProtestMap, type MapHandle } from "./ProtestMap";
 
 type Counts = { total: number; places: Place[] };
@@ -170,7 +171,9 @@ export function ProtestApp() {
 
       <section className="panel" aria-label="סימון הגעה">
         <header>
-          <h1>אני בהפגנה</h1>
+          <h1>
+            אני בהפגנה <Flag />
+          </h1>
           <p className="total" aria-live="polite">
             <strong>{counts ? number.format(counts.total) : "–"}</strong>
             <span>סימנו הגעה היום</span>
