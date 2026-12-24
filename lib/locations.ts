@@ -41,6 +41,7 @@ export const LOCATIONS: ProtestLocation[] = [
   { id: "p25", name: "כפר סבא (ויצמן)", time: "19:30", lat: 32.1755, lng: 34.9072, radiusM: 1000 },
   { id: "p26", name: "כיכר פריז, ירושלים", time: "19:30", lat: 31.7750, lng: 35.2176 },
   { id: "p27", name: "ירושלים (רחוב לייב יפה)", time: "20:00", lat: 31.7447, lng: 35.2209 },
+  { id: "p51", name: "ירושלים (רחוב העוגב)", time: "20:00", lat: 31.7758, lng: 35.2322 },
   { id: "p28", name: "צומת מבשרת", time: "19:30", lat: 31.7986, lng: 35.1457, radiusM: 1000 },
   { id: "p29", name: "בית שמש (כביש 38/10)", time: "19:30", lat: 31.7448, lng: 34.9876, radiusM: 3500 },
   { id: "p30", name: "צומת הר ברכה", time: "19:30", lat: 32.1767, lng: 35.2721, radiusM: 1000 },
