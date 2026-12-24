@@ -1,0 +1,11 @@
+node_modules
+.next
+.env*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+public/maplibre
+# Poster with organisers' phone numbers
+*.jpeg
+*.jpg
